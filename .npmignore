@@ -1,0 +1,29 @@
+# TypeScript source (only publish compiled dist/)
+src/
+bin/
+
+# TypeScript / Lint configuration
+tsconfig.json
+eslint.config.js
+vitest.config.ts
+
+# Internal tools / working directories
+.tokuye/
+.epunkine/
+epics/
+
+# Test files
+*.test.ts
+**/*.test.ts
+
+# Development files
+.gitignore
+package-lock.json
+
+# env / secret files (must not be published to npm)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,42 @@
+node_modules/
+dist/
+.epunkine/results/
+*.js.map
+
+# build outputs
+build/
+.next/
+out/
+coverage/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.*
+!.env.example
+
+# cache
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

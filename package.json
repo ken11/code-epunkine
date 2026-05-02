@@ -1,0 +1,62 @@
+{
+  "name": "@ken11/code-epunkine",
+  "version": "0.1.0",
+  "description": "AI-era repository health auditor",
+  "author": "ken11",
+  "keywords": [
+    "cli",
+    "code-quality",
+    "ai",
+    "llm",
+    "bedrock",
+    "openai",
+    "health-check"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ken11/code-epunkine.git"
+  },
+  "bin": {
+    "epunkine": "./dist/bin/epunkine.js"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src bin --ext .ts",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@strands-agents/sdk": "0.7.0",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "express": "^5.2.1",
+    "glob": "^13.0.6",
+    "ignore": "^7.0.5",
+    "js-yaml": "^4.1.1",
+    "open": "^11.0.0",
+    "openai": "6.7.0",
+    "ora": "^8.2.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.33.1",
+    "@typescript-eslint/parser": "^8.33.1",
+    "eslint": "^9.28.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
